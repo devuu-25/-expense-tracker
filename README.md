@@ -5,17 +5,7 @@
 
 ---
 
-## 📁 Projects Included
-
-### Project 1: To-Do List
-A command-line task manager that allows users to:
-- Add tasks
-- View all tasks with numbering
-- Exit the program
-
-**Key Skills:** Lists, append(), enumerate(), loops
-
----
+## 📁 Project Included
 
 ### Project 2: Expense Tracker
 A program that tracks expenses and calculates total spending:
@@ -24,16 +14,6 @@ A program that tracks expenses and calculates total spending:
 - Exit to see summary
 
 **Key Skills:** Accumulator pattern, type conversion, sentinel values
-
----
-
-### Project 3: Random Password Generator
-A secure password generator that:
-- Asks for password length (minimum 8)
-- Generates cryptographically secure passwords
-- Uses `secrets` module
-
-**Key Skills:** Module imports, string manipulation, `.join()`
 
 ---
 
@@ -46,6 +26,4 @@ A secure password generator that:
 
 ## 🚀 How to Run
 ```bash
-python todo.py
 python expense_tracker.py
-python password_generator.py
